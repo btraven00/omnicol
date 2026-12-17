@@ -14,6 +14,7 @@ remotes::install_github("btraven00/omnicol")
 
 ```r
 library(omnicol)
+library(ggplot2)
 
 omnicol
 #>  [1] "#b82033" "#fa8e1b" "#dec03c" "#738c18" "#045207"
@@ -22,13 +23,18 @@ omnicol
 # base graphics
 barplot(1:10, col = omnicol)
 
-# ggplot2
-ggplot2::scale_colour_manual(values = omnicol)
-ggplot2::scale_fill_manual(values = omnicol)
+# ggplot2: picks the colours for you, up to ten groups
+ggplot(iris, aes(Sepal.Length, Sepal.Width, colour = Species)) +
+  geom_point() +
+  scale_colour_omnicol()   # or scale_fill_omnicol()
 
 # colour-blind safety check
 pals::pal.safe(omnicol, main = "omnicol")
 ```
+
+The ggplot2 scales reorder the colours (blue, orange, green, teal, ...) to keep
+them distinct for colour-blind readers too. From eight groups on, some pairs get
+hard to tell apart, so add labels or shapes.
 
 ## Shades
 
