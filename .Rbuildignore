@@ -1,1 +1,3 @@
 ^themes$
+^data-raw$
+^CITATION\.cff$

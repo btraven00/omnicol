@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this palette, please cite it as below."
+type: software
+title: "omnicol: A colour palette for data visualisation"
+version: 0.2.0
+date-released: 2026-12-17
+authors:
+  - name: "Robinson Lab, University of Zurich"
+repository-code: "https://github.com/btraven00/omnicol"
+url: "https://github.com/btraven00/omnicol"
+license: MIT
+keywords:
+  - colour palette
+  - data visualisation
+  - R
