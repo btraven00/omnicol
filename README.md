@@ -30,6 +30,28 @@ ggplot2::scale_fill_manual(values = omnicol)
 pals::pal.safe(omnicol, main = "omnicol")
 ```
 
+## Shades
+
+Every colour comes in nine shades, from 10 (lightest) to 90 (darkest).
+50 is the original colour.
+
+![omnicol shades](man/figures/shades.png)
+
+```r
+omnicol_show()          # draw the chart above
+
+omni$red80              # one shade: type omni$ and let autocomplete help
+omnicol_ramp("blue")    # all nine blues, light to dark
+
+# paired groups
+ggplot2::scale_fill_manual(values = c(control = omni$blue30, treated = omni$blue70))
+
+# continuous values
+ggplot2::scale_fill_gradientn(colours = omnicol_ramp("blue"))
+```
+
+Steps are relative to each colour: `yellow60` is lighter than `green60`.
+
 ## Editor themes
 
 Dark and light themes built on the palette live in [`themes/`](themes):

@@ -5,3 +5,5 @@ Authors@R: person("Ben", email = "ben.uzh@proton.me", role = c("aut", "cre"))
 Description: Provides the ten-colour 'omnicol' qualitative palette.
 License: MIT + file LICENSE
 Encoding: UTF-8
+Imports: graphics, grDevices
+Collate: omnicol.R shades.R tools.R

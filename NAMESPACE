@@ -1,1 +1,4 @@
 export(omnicol)
+export(omni)
+export(omnicol_ramp)
+export(omnicol_show)
