@@ -1,0 +1,15 @@
+bibentry(
+  bibtype = "Manual",
+  key = "omnicol",
+  title = "omnicol: A colour palette for data visualisation",
+  author = person("Robinson Lab, University of Zurich"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://github.com/btraven00/omnicol",
+  textVersion = paste0(
+    "Robinson Lab, University of Zurich (2026). ",
+    "omnicol: A colour palette for data visualisation. ",
+    "R package version ", meta$Version, ". ",
+    "https://github.com/btraven00/omnicol"
+  )
+)

@@ -1,6 +1,6 @@
 # omnicol
 
-A ten-colour qualitative palette for R.
+A colour palette for data visualisation: ten colours, each in nine shades.
 
 ![omnicol](man/figures/omnicol.png)
 
@@ -71,6 +71,14 @@ Dark and light themes built on the palette live in [`themes/`](themes):
   cp -r themes/vscode ~/.vscode/extensions/btraven00.omnicol-0.1.0    # VS Code
   cp -r themes/vscode ~/.positron/extensions/btraven00.omnicol-0.1.0  # Positron
   ```
+
+## Citation
+
+> Robinson Lab, University of Zurich (2026). *omnicol: A colour palette for data
+> visualisation*. R package version 0.2.0.
+> https://github.com/btraven00/omnicol
+
+In R, `citation("omnicol")` gives the same reference.
 
 ## Authorship
 
